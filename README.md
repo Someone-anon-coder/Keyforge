@@ -4,7 +4,7 @@ An offline, stateless password generator for your laptop and phone.
 
 You type your name and one master secret, and Keyforge works out a different strong password for every site from those two things. Nothing is stored: no vault, no account, no sync, no list of your sites. If you know the name and secret, you can get every password back on any device.
 
-**Try it:** https://keyforge.aayush-c2684.workers.dev
+**Try it:** https://keyforge.choreless.workers.dev
 
 ## How it works
 
